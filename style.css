@@ -1,0 +1,81 @@
+h1 {
+	color: green;
+	text-align: center;
+       font-family: Playball, cursive;
+    font-size: 50px;
+}
+
+h2, h4, h3{
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+
+ul {
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-image: url('fundo.png');
+  
+  background-size: cover;
+  
+  background-position: center;
+  
+  background-repeat: no-repeat;
+  
+  background-attachment: fixed;
+  
+  min-height: 100vh;
+   margin: 0;
+}
+
+hr{
+    margin-left: -50px;
+    margin-right: 0;
+    height: 4px;
+    background-color: green;
+    border: none;
+}
+
+a {
+	color: green;
+font-family: Arial, Helvetica, sans-serif;
+}	
+
+a:hover {
+	color: darkgreen
+	}
+
+body{
+    margin-left: 50px;
+}
+
+p{
+    font-size: 20px;
+	 font-family: Arial, Helvetica, sans-serif;
+}
+
+input{
+    width: 250px;
+}
+
+button{
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: darkgreen;
+}
+
+img, video {
+    background-color: green;
+    padding: 8px;
+    border: 3px darkgreen;
+    border-radius: 12px;
+    box-shadow: 3px 3px 8px gray;
+}
